@@ -1,0 +1,22 @@
+{
+  "name": "ember-sports-pool",
+  "version": "1.0.0",
+  "description": "Encrypted exposure sports betting with FHE",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.0",
+    "@openzeppelin/contracts": "^5.0.2"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@fhevm/solidity": "^0.9.1",
+    "@fhevm/hardhat-plugin": "0.3.0-1",
+    "@fhevm/mock-utils": "0.3.0-1",
+    "hardhat": "^2.19.0"
+  }
+}
