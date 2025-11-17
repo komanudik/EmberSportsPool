@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 6.5%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 6.5%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 188 100% 50%;
+    --primary-foreground: 0 0% 4%;
+
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 158 100% 50%;
+    --accent-foreground: 0 0% 4%;
+
+    --destructive: 340 100% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 188 100% 50%;
+
+    --radius: 0.375rem;
+
+    --neon-blue: 188 100% 50%;
+    --neon-green: 158 100% 50%;
+    --neon-red: 340 100% 50%;
+    --neon-purple: 280 100% 60%;
+    
+    --glow-blue: 0 0 20px hsl(var(--neon-blue) / 0.5);
+    --glow-green: 0 0 20px hsl(var(--neon-green) / 0.5);
+    --glow-red: 0 0 20px hsl(var(--neon-red) / 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+@layer utilities {
+  .text-glow-blue {
+    text-shadow: var(--glow-blue);
+  }
+  
+  .text-glow-green {
+    text-shadow: var(--glow-green);
+  }
+  
+  .text-glow-red {
+    text-shadow: var(--glow-red);
+  }
+
+  .border-glow-blue {
+    box-shadow: var(--glow-blue);
+  }
+
+  .border-glow-green {
+    box-shadow: var(--glow-green);
+  }
+
+  .border-glow-red {
+    box-shadow: var(--glow-red);
+  }
+}
